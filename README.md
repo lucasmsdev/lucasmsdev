@@ -1,6 +1,6 @@
 ## Fala ai! Sou o Lucas Machado.
 ### Vice Campeão São Paulo Skills #53 Computação em Nuvem (Competidor)
-### Campeão Sãu Paulo Skills #54 Cibersegurança (Treinador)
+### Campeão São Paulo Skills #54 Cibersegurança (Treinador)
 ### 4º colocado Competição de IA Generativa Brasileiro (Amazon Web Services)
 
 &nbsp;
